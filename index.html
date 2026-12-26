@@ -7,6 +7,18 @@
 <!-- دروستکار: Zana -->
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@800&family=Vazirmatn:wght@400;600&display=swap" rel="stylesheet">
 <style>
+  /* دوو کارت لە تەنیشت یەک */
+#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:700px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#list .item{display:flex;flex-direction:column;padding:34px 10px 12px;text-align:center}
+.who{flex-direction:column;gap:6px;flex:1}
+.who h3{font-size:1rem}
+.job{font-size:.9rem}
+.place{font-size:.8rem}
+.avatar{width:58px;height:58px;font-size:1.5rem;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--sun)}
+#list .btns{flex-direction:column;gap:6px}
+#list .btns a{flex:none;padding:7px;font-size:.9rem}
+.ribbon{left:50%;transform:translateX(-50%);font-size:.8rem}
 :root{--bg:#eef3f4;--card:#fff;--ink:#102a33;--blue:#0d5c75;--sun:#ffc42e}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
@@ -24,6 +36,7 @@ a.btn{flex:1;text-align:center;text-decoration:none;padding:10px;border-radius:6
 a.btn.alt{background:var(--sun);color:var(--ink)}
 .plans{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:12px}
 footer{text-align:center}
+  
 
 /* دیزاینی تابلۆی دوکان */
 :root{--bg:#f3f6f5;--blue:#141414;--sun:#f2b32c;--red:#b3362d}
